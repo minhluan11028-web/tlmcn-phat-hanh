@@ -2,18 +2,18 @@
   "du_lieu": {
     "san_pham": "TLMCN",
     "kenh": "on_dinh",
-    "phien_ban": "2.1.4",
-    "ngay_phat_hanh": "2026-12-17",
+    "phien_ban": "2.1.5",
+    "ngay_phat_hanh": "2026-12-26",
     "phien_ban_toi_thieu": "0.0.0",
     "bat_buoc": false,
-    "url": "https://github.com/minhluan11028-web/tlmcn-phat-hanh/releases/download/V2.1.4/ThietKeThuyLoi_V2.1.4_Setup.exe",
-    "sha256": "a6c4dc43c7b2a0e944a2934762be6c99c0a8de36f399f69b3cb8340fc6f61be8",
-    "kich_thuoc": 44524158,
+    "url": "https://github.com/minhluan11028-web/tlmcn-phat-hanh/releases/download/V2.1.5/ThietKeThuyLoi_V2.1.5_Setup.exe",
+    "sha256": "19e3d9165927659b7ed4aee189ce4a3e37e5047044311483265726ac2be8c9db",
+    "kich_thuoc": 45732175,
     "ghi_chu": "",
     "thu_hoi": [
       3,
       100002
     ]
   },
-  "chu_ky": "gtek83LY6Ivp7/F6k+vj5Rob+m+IhZ94y6cOWfZGQAZp35nBZZf2AKIKlnw0vAg7WdNCl9+QIFDfDEzv6ZcCBA=="
+  "chu_ky": "GPqaw1UuyHKdQ/MUJorypSjlEBhEHJ/L8FpdIfa5V26Yc/Cf+SHDuC8FyCSw8gwVFFJyRVd838S9YRuMvrGBBA=="
 }
